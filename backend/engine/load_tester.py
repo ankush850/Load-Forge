@@ -1,0 +1,7 @@
+import asyncio
+
+class LoadTester:
+    def __init__(self, url: str, total_requests: int, concurrency: int):
+        self.url = url
+        self.total_requests = total_requests
+        self.concurrency = concurrency
