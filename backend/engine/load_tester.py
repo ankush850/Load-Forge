@@ -5,3 +5,7 @@ class LoadTester:
         self.url = url
         self.total_requests = total_requests
         self.concurrency = concurrency
+
+
+    async def _single_request(self, session, semaphore, index, records):
+        pass
