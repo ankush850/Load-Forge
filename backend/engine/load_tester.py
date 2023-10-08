@@ -9,3 +9,6 @@ class LoadTester:
 
     async def _single_request(self, session, semaphore, index, records):
         pass
+
+
+    # aiohttp ClientSession connector setup
