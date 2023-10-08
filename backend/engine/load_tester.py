@@ -12,3 +12,6 @@ class LoadTester:
 
 
     # aiohttp ClientSession connector setup
+
+
+    # asyncio Semaphore concurrency bounds
