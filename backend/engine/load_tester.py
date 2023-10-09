@@ -18,3 +18,6 @@ class LoadTester:
 
 
     # time.perf_counter() precision timing
+
+
+    # latency calculation and error capture
