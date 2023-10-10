@@ -21,3 +21,6 @@ class LoadTester:
 
 
     # latency calculation and error capture
+
+
+    # RPS and total time aggregation
