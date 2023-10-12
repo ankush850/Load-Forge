@@ -30,3 +30,6 @@ class LoadTester:
 
 
     # status code distribution
+
+
+    # latency series points
