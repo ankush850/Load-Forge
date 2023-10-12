@@ -27,3 +27,6 @@ class LoadTester:
 
 
     # percentile calculations (p50, p90, p95, p99)
+
+
+    # status code distribution
