@@ -24,3 +24,6 @@ class LoadTester:
 
 
     # RPS and total time aggregation
+
+
+    # percentile calculations (p50, p90, p95, p99)
