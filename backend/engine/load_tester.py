@@ -33,3 +33,6 @@ class LoadTester:
 
 
     # latency series points
+
+
+    # math rank optimization
