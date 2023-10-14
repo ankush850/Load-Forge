@@ -42,3 +42,6 @@ class LoadTester:
 
 
     # spike mode burst
+
+
+    # ramp mode scheduling
