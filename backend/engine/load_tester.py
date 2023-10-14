@@ -45,3 +45,6 @@ class LoadTester:
 
 
     # ramp mode scheduling
+
+
+    # ramp duration constraints
