@@ -39,3 +39,6 @@ class LoadTester:
 
 
     # normal mode dispatch
+
+
+    # spike mode burst
