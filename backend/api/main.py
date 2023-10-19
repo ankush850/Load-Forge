@@ -9,3 +9,6 @@ app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_credentials=True, 
 @app.get("/health")
 async def health_check() -> dict:
     return {"status": "ok"}
+
+
+# POST /test route handler
