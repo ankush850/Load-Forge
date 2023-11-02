@@ -4,3 +4,5 @@ function ResultsDashboard() { return <div>Results</div>; }
 export default ResultsDashboard;
 
 // metric cards
+
+// min/max/total latency
