@@ -105,3 +105,5 @@ function LatencyChart({ data, showAverage }) {
 }
 
 export default LatencyChart;
+
+// moving average calculation
