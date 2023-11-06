@@ -45,3 +45,5 @@ function InsightsPanel({ results, meta }) {
 }
 
 export default InsightsPanel;
+
+// heuristic diagnostic rules
