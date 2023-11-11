@@ -68,3 +68,5 @@ function CompareView({ left, right }) {
 }
 
 export default CompareView;
+
+// difference snapshot delta calculations
